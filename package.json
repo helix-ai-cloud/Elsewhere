@@ -1,0 +1,16 @@
+{
+  "name": "elsewhere-music",
+  "version": "0.1.0",
+  "private": true,
+  "description": "彼处 · 用文字创作持续演化的器乐声景",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build:keychain": "swiftc Keychain.swift -o keychain-helper",
+    "test": "node tests/check.mjs && node tests/test.mjs && node tests/research-test.mjs",
+    "test:browser": "node tests/playback-test.mjs && node tests/bank-test.mjs"
+  }
+}

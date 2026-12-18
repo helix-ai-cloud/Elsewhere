@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.local/
+keychain-helper
+keychain-helper.*
+node_modules/
+coverage/
+*.log
+*.pem
+*.key
+*.p12
+*.zip
+.vscode/
+.idea/
